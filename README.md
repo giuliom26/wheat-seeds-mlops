@@ -4,7 +4,7 @@ A deep-learning model (TensorFlow/Keras) that predicts the variety of a wheat ke
 (**Kama, Rosa or Canadian**) from 7 measurements. The project covers the full pipeline:
 data → exploration → training → evaluation → experiment tracking (MLflow) → cloud deployment.
 
-- **Live app:** <PUT YOUR STREAMLIT APP URL HERE>
+- **Live app:** [<PUT YOUR STREAMLIT APP URL HERE>](https://wheat-seed-classifier.streamlit.app)
 - **Dataset:** [Wheat Seeds (Kaggle)](https://www.kaggle.com/datasets/jmcaro/wheat-seedsuci), originally from the UCI repository
 - **Team:** Giulio Marotti
 
