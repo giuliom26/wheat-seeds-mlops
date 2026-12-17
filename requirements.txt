@@ -1,7 +1,8 @@
-tensorflow
+tensorflow==2.21.0
 pandas
 numpy
 matplotlib
 scikit-learn
 mlflow
 gradio
+streamlit

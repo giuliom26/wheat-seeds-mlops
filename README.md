@@ -1,16 +1,10 @@
----
-title: Wheat Seed Classifier
-sdk: gradio
-app_file: app.py
----
-
 # Wheat Seed Classifier – End-to-End MLOps Project
 
 A deep-learning model (TensorFlow/Keras) that predicts the variety of a wheat kernel
 (**Kama, Rosa or Canadian**) from 7 measurements. The project covers the full pipeline:
 data → exploration → training → evaluation → experiment tracking (MLflow) → cloud deployment.
 
-- **Live app:** <PUT YOUR HUGGING FACE SPACE URL HERE>
+- **Live app:** <PUT YOUR STREAMLIT APP URL HERE>
 - **Dataset:** [Wheat Seeds (Kaggle)](https://www.kaggle.com/datasets/jmcaro/wheat-seedsuci), originally from the UCI repository
 - **Team:** <Name 1>, <Name 2>
 
@@ -25,7 +19,7 @@ data → exploration → training → evaluation → experiment tracking (MLflow
 | Tuning | 3 settings of layer size / learning rate / epochs | `train.py` step 5 |
 | Evaluation | Test accuracy, training curve, confusion matrix | `plots/` |
 | Tracking | Params, metrics and charts logged for every run | MLflow (`mlruns/`) |
-| Deployment | Gradio web app on Hugging Face Spaces | `app.py` |
+| Deployment | Streamlit web app on Streamlit Community Cloud (local Gradio version also included) | `streamlit_app.py`, `app.py` |
 
 ## How to run it
 
@@ -33,7 +27,8 @@ data → exploration → training → evaluation → experiment tracking (MLflow
 pip install -r requirements.txt
 python train.py      # trains, logs to MLflow, saves model/seeds_model.keras
 mlflow ui --backend-store-uri sqlite:///mlflow.db   # open http://localhost:5000 to compare runs
-python app.py        # open http://127.0.0.1:7860 to try the app locally
+streamlit run streamlit_app.py   # the deployed app, at http://localhost:8501
+python app.py                    # Gradio version, at http://127.0.0.1:7860
 ```
 
 ## Results
@@ -47,7 +42,8 @@ Best test accuracy: **<fill in from train.py output>**
 
 ```
 train.py            data, charts, training, MLflow tracking
-app.py              web app for predictions
+streamlit_app.py    web app deployed to the cloud
+app.py              same app built with Gradio (local)
 model/              saved Keras model (created by train.py)
 plots/              charts (created by train.py)
 requirements.txt    Python packages
