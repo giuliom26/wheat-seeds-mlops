@@ -6,7 +6,7 @@ data → exploration → training → evaluation → experiment tracking (MLflow
 
 - **Live app:** <PUT YOUR STREAMLIT APP URL HERE>
 - **Dataset:** [Wheat Seeds (Kaggle)](https://www.kaggle.com/datasets/jmcaro/wheat-seedsuci), originally from the UCI repository
-- **Team:** <Name 1>, <Name 2>
+- **Team:** Giulio Marotti
 
 ## Pipeline
 
