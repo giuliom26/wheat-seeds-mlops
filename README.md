@@ -33,7 +33,7 @@ python app.py                    # Gradio version, at http://127.0.0.1:7860
 
 ## Results
 
-Best test accuracy: **<fill in from train.py output>**
+Best test accuracy: **83.3%** (all 3 settings reached the same accuracy)
 
 ![Confusion matrix](plots/confusion_matrix.png)
 ![Training curve](plots/training_curve.png)
